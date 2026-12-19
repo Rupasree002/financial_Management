@@ -1,0 +1,18 @@
+FINSIGHT AI - INTEGRATED WINDOWS 11 PROJECT
+
+1. Extract this ZIP.
+2. Open the extracted financial_document_intelligence folder in VS Code.
+3. Open Terminal and run:
+   py -3.11 -m venv .venv
+   .venv\\Scripts\\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+4. Start backend in Terminal 1:
+   uvicorn backend.main:app --reload
+5. Start frontend in Terminal 2:
+   .venv\\Scripts\\Activate.ps1
+   streamlit run frontend/app.py
+6. Open http://localhost:8501 and create your account.
+
+API docs: http://127.0.0.1:8000/docs
+Important: local prototype only. Do not upload confidential real financial statements.
